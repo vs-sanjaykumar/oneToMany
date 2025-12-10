@@ -1,0 +1,9 @@
+D:\Relationship\oneToMany\src\main\java\com\example\demo\controller\CourseController.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\controller\UniversityController.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\DemoApplication.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\model\Course.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\model\University.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\repository\CourseRepository.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\repository\UniversityRepository.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\service\CourseService.java
+D:\Relationship\oneToMany\src\main\java\com\example\demo\service\UniversityService.java
